@@ -5,11 +5,11 @@
 	"name": "MapArtCopyright",
 	"description": "Mod adds copyright and other functionality for filled maps",
 	"authors": [
-		"somyk"
+		"Miglon"
 	],
 	"contact": {
-		"sources": "https://github.com/somykOS/MapArtCopyright",
-		"discord": "somyk"
+		"sources": "https://github.com/Miglonch/MapArtCopyrightFork",
+		"discord": "Miglon"
 	},
 	"icon": "assets/mapartcopyright/icon.png",
 	"license": "MPL 2.0",
@@ -20,12 +20,12 @@
 		]
 	},
 	"mixins": [
-      "mapartcopyright.mixins.json"
+		"mapartcopyright.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.16.14",
-		"minecraft": "~1.21.6",
-		"java": ">=21",
+		"fabricloader": ">=0.19.2",
+		"minecraft": "26.1.2",
+		"java": ">=25",
 		"fabric-api": "*"
 	}
 }
